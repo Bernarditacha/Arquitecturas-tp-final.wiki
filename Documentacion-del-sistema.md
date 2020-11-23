@@ -18,7 +18,7 @@ A continuación se provee la documentación de los controladores involucrados:
 * [Viaje controller](http://localhost:8080/swagger-ui/#/viaje-controller)
 * [Hotel controller](http://localhost:8080/swagger-ui/#/hotel-controller)
 * [Vuelo controller](http://localhost:8080/swagger-ui/#/vuelo-controller)
-
+* [Usuario controller](http://localhost:8080/swagger-ui/#/usuarios)
 ***
 
 > **Vistas**
