@@ -24,7 +24,7 @@ A continuación se provee la documentación de los controladores involucrados:
 > **Vistas**
 
 *Vistas de modulos o estaticas*
-1. [Diagrama de clases](https://app.lucidchart.com/lucidchart/3e10f7d9-8211-49aa-983e-6ea4d4428ab4/edit?shared=true&page=0_0#?folder_id=home&browser=icon)
-
-*Vistas de componente y conectores*
+1. [Modulos basados en clases](https://app.lucidchart.com/lucidchart/3e10f7d9-8211-49aa-983e-6ea4d4428ab4/edit?shared=true&page=0_0#?folder_id=home&browser=icon)
+2. [Modulos basados en packages](https://app.lucidchart.com/lucidchart/invitations/accept/ff960e98-0bb2-40d8-b455-a075d0ade74b)
+Vistas de componente y conectores*
 1. Representacion de la estructura del sistema [C&C](https://app.lucidchart.com/lucidchart/invitations/accept/e9538bc7-a3d9-4cda-8a57-ea1534b6a40f)
