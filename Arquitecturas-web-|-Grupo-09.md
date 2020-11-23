@@ -1,1 +1,0 @@
-Integrantes: German Wibaux, Bernardita Chacon
