@@ -9,7 +9,16 @@
 * **Base de Datos:** MySQL
 
 ***
+***
 
+> **Información relevante para levantar localmente el proyecto**
+
+* **Agenda viajes:** localhost:8080
+* **Usuarios:** localhost:8085
+* **Cliente:** [AgendaViajes](https://arquiwebtpfinal-2acaa.web.app/registration-login)
+
+***
+***
 > **Decisiones de implementación**
 
 Para comenzar con el desarrollo del sistema web, en primera instancia, se tomo la decisión de crear una base de datos MySQL con las tablas que cumplieran con los requerimientos detallados. Acto seguido, se llevo a cabo la creación de un microservicio para manipular los Usuarios de la aplicación y un servicio para la manipulación de los Viajes con sus respectivos planes. En cada servicio se crearon las entidades involucradas y la obtención de los datos se lleva a cabo a través de controladores rest quienes se encargan de posibilitar la obtención, creación, edición y eliminación de datos en la base de datos mediante repositorios, definidos, producto de la utilización del patrón repository.
@@ -19,6 +28,7 @@ A continuación se provee la documentación de los controladores involucrados:
 * [Hotel controller](http://localhost:8080/swagger-ui/#/hotel-controller)
 * [Vuelo controller](http://localhost:8080/swagger-ui/#/vuelo-controller)
 * [Usuario controller](http://localhost:8080/swagger-ui/#/usuarios)
+***
 ***
 
 > **Vistas**
