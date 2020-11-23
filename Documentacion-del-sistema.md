@@ -27,4 +27,4 @@ A continuación se provee la documentación de los controladores involucrados:
 1. [Diagrama de clases](https://app.lucidchart.com/lucidchart/3e10f7d9-8211-49aa-983e-6ea4d4428ab4/edit?shared=true&page=0_0#?folder_id=home&browser=icon)
 
 *Vistas de componente y conectores*
-1. [C&C](https://app.lucidchart.com/lucidchart/efb56a04-3345-4823-a6bb-5704c4f564bd/edit?page=0_0#?folder_id=home&browser=icon)
+1. Representacion de la estructura del sistema [C&C](https://app.lucidchart.com/lucidchart/invitations/accept/e9538bc7-a3d9-4cda-8a57-ea1534b6a40f)
