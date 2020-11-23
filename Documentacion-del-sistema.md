@@ -28,6 +28,7 @@ A continuación se provee la documentación de los controladores involucrados:
 2. [Modulos basados en packages](https://app.lucidchart.com/lucidchart/invitations/accept/ff960e98-0bb2-40d8-b455-a075d0ade74b)
 
 *Vistas de componente y conectores*
-Ejemplos claros de la estructura del sistema
+
+Ejemplos concisos de la estructura del sistema
 1. [C&C](https://app.lucidchart.com/lucidchart/invitations/accept/e9538bc7-a3d9-4cda-8a57-ea1534b6a40f)
 2. [C&C](https://app.lucidchart.com/lucidchart/18e2107e-6019-4a15-9e34-22e371fd2aa5/edit?page=0_0#?folder_id=home&browser=icon)
